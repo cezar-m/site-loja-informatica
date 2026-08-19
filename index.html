@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+	<link rel="stylesheet" href="./src/css/styles.css">
+	<title>TechPoint Store | Tecnologia</title>
+</head>
+<body>
+	
+	<header class="cabecalho">
+		<div class="conteudo-cabecalho">
+			<a href="#inicio" class="logo">
+				<span class="logo-icone">T</span>
+				<span>TechPoint</span>
+			</a>
+			<nav class="navegacao" aria-label="Navegação principal">
+				<a href="#inicio">Início</a>
+				<a href="#produtos">Produtos</a>
+				<a href="#avaliacoes">Avaliações</a>
+				<a href="#localizacao">Localização</a>
+			</nav>
+			<a class="botao-whatsapp botao-cabecalho" href="https://wa.me/5511969289772?text=Olá!%20Quero%20conhecer%20os%20produtos%20da%20TechPoint." target="_blank" rel="noopener">
+				Comprar pelo WhatsApp
+			</a>
+			<button class="botao-menu" id="botao-menu" aria-label="Abrir menu">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+		</div>
+		<div class="menu-mobile" id="menu-mobile">
+			<a href="#inicio">Início</a>
+			<a href="#produtos">Produtos</a>
+			<a href="#avaliacoes">Avaliações</a>
+			<a href="#localizacao">Localização</a>
+			<a class="botao-whatsapp" href="https://wa.me/5511969289772?text=Olá!%20Quero%20conhecer%20os%20produtos%20da%20TechPoint." target="_blank" rel="noopener">
+				Comprar pelo WhatsApp
+			</a>
+		</div>
+	</header>
+	
+	<main>
+		<section class="banner" id="inicio">
+			<div class="circulo-tecnologia">
+				<span></span>
+				<span></span>
+				<span></span>
+				<span></span>
+			</div>
+			<div class="lista-produtos-banner">
+				<article class="item-banner ativo">
+					<div class="imagem-produto-banner">
+						<div class="brilho-produto"></div>
+						<img src="./img/apple-watch.png" alt="Apple Watch">
+					</div>
+					<div class="conteudo-banner">
+						<span class="etiqueta-produto">NOVO LANÇAMENTO</span>
+						<h1>Apple Watch<br><strong>Series 10</strong></h1>
+						<p>
+							Tecnologia inteligente para acompanhar seu dia.
+                            Design moderno, monitoramento e recursos avançados
+                            em um único dispositivo.
+						</p>
+						<div class="acoes-banner">
+							<a href="#produtos" class="botao-principal">Ver produtos</a>
+							<a class="botao-whatsapp" href="https://wa.me/5511969289772?text=Olá!%20Quero%20conhecer%20os%20produtos%20da%20TechPoint." target="_blank" rel="noopener">
+								Comprar pelo WhatsApp
+							</a>
+						</div>
+					</div>
+				</article>
+				<article class="item-banner">
+					<div class="imagem-produto-banner">
+						<div class="brilho-produto"></div>
+						<img src="./img/air-pods.png" alt="AirPods Max">
+					</div>
+					<div class="conteudo-banner">
+						<span class="etiqueta-produto">SOM PREMIUM</span>
+						<h1>AirPods<br><strong>Max</strong></h1>
+						<p>
+							Som envolvente, acabamento premium e conforto
+                            para você aproveitar suas músicas, filmes e jogos.
+						</p>
+						<div class="acoes-banner">
+							<a href="#produtos" class="botao-principal">Ver produtos</a>
+							<a class="botao-whatsapp" href="https://wa.me/5511969289772?text=Olá!%20Quero%20conhecer%20os%20produtos%20da%20TechPoint." target="_blank" rel="noopener">
+								Comprar pelo WhatsApp
+							</a>
+						</div>
+					</div>
+				</article>
+				<article class="item-banner">
+					<div class="imagem-produto-banner">
+						<div class="brilho-produto"></div>
+						<img src="./img/vision-pro.png" alt="Apple Vision Pro">
+					</div>
+					<div class="conteudo-banner">
+						<span class="etiqueta-produto">EXPERIÊNCIA IMERSIVA</span>
+						<h1>Vision<br><strong>Pro</strong></h1>
+						<p>
+							Uma nova forma de experimentar conteúdo digital,
+                            produtividade e entretenimento com tecnologia imersiva.
+						</p>
+						<div class="acoes-banner">
+							<a href="#produtos" class="botao-principal">Ver produtos</a>
+							<a class="botao-whatsapp" href="https://wa.me/5511969289772?text=Olá!%20Quero%20conhecer%20os%20produtos%20da%20TechPoint." target="_blank" rel="noopener">
+								Comprar pelo WhatsApp
+							</a>
+						</div>
+					</div>
+				</article>
+				<div class="controles-banner">
+					<button class="seta-banner" id="anterior" aria-label="Produto anterior">&#10094;</button>
+					<div class="indicadores-banner">
+						<span class="numero-banner">01</span>
+						<div class="ponto-banner">
+							<button class="ponto ativo" data-indice="0" aria-label="Slide 1"></button>
+							<button class="ponto" data-indice="1" aria-label="Slide 2"></button>
+							<button class="ponto" data-indice="2" aria-label="Slide 3"></button>
+						</div>
+					</div>
+					<button class="seta-banner" id="proximo" aria-label="Próximo produto">&#10095;</button>
+				</div>
+			</div>
+		</section>
+		<section class="secao-pesquisa" id="produtos">
+			<div class="titulo-secao">
+				<span>TECNOLOGIA PARA VOCÊ</span>
+				<h2>Encontre seu próximo produto</h2>
+				<p>Pesquise por relógios, áudio, realidade virtual e acessórios.</p>
+			</div>
+			<div class="campo-pesquisa">
+				<span><i class="fa-solid fa-magnifying-glass"></i></span>
+				<input type="search" id="campo-pesquisa" placeholder="Pesquisa produto..." autocomplete="off">
+			</div>
+			<div class="grade-produtos" id="grade-produtos">
+				<article class="card-produto" data-produto="apple watch series 10 smartwatch relógio">
+					<div class="imagem-card">
+						<img src="./img/apple-watch.png" alt="Apple Watch Series 10">
+					</div>
+					<span class="categoria-card">SMARTWATCH</span>
+					<h3>Apple Watch Series 10</h3>
+					<p>Smartwatch moderno para acompanhar sua rotina.</p>
+					<div class="rodape-card">
+						<strong>R$ 4.999,00</strong>
+						<a class="botao-comprar" href="https://wa.me/5511969289772?text=Olá!%20Quero%20comprar%20o%20Apple%20Watch%20Series%2010." target="_blank" rel="noopener">Comprar</a>
+					</div>
+				</article>
+				<article class="card-produto" data-produto="airpods max fone audio som premium">
+					<div class="imagem-card">
+						<img src="./img/air-pods.png" alt="AirPods Max">
+					</div>
+					<span class="categoria-card">ÁUDIO</span>
+					<h3>AirPods Max</h3>
+					<p>Áudio premium com design confortável e elegante.</p>
+					<div class="rodape-card">
+						<strong>R$ 5.999,00</strong>
+						<a class="botao-comprar" href="https://wa.me/5511969289772?text=Olá!%20Quero%20comprar%20os%20AirPods%20Max." target="_blank" rel="noopener">Comprar</a>
+					</div>
+				</article>
+				<article class="card-produto" data-produto="vision pro realidade virtual oculos imersivo">
+					<div class="imagem-card">
+						<img src="./img/vision-pro.png" alt="Apple Vision Pro">
+					</div>
+					<span class="categoria-card">REALIDADE IMERSIVA</span>
+					<h3>Apple Vision Pro</h3>
+					<p>Experiência imersiva para trabalho e entretenimento.</p>
+					<div class="rodape-card">
+						<strong>R$ 29.999,00</strong>
+						<a class="botao-comprar" href="https://wa.me/5511969289772?text=Olá!%20Quero%20comprar%20o%20Apple%20Vision%20Pro." target="_blank" rel="noopener">Comprar</a>
+					</div>
+				</article>
+				<article class="card-produto" data-produto="notebook gamer acer nitro 5 notebook computador gamer">
+					<div class="imagem-card">
+						<img src="./img/notebook.png" alt="Notebook Gamer Acer Nitro 5">
+					</div>
+					<span class="categoria-card">GAMER</span>
+					<h3>Notebook Gamer Acer Nitro 5</h3>
+					<p>Alto desempenho para jogos, estudos e trabalho.</p>
+					<div class="rodape-card">
+						<strong>R$ 4.899,00</strong>
+						<a class="botao-comprar" href="https://wa.me/5511969289772?text=Olá!%20Quero%20comprar%20o%20Notebook%20Gamer%20Acer%20Nitro%205." target="_blank" rel="noopener">Comprar</a>
+					</div>
+				</article>
+				<article class="card-produto" data-produto="mouse gamer logitech g502 mouse periferico">
+					<div class="imagem-card">
+						<img src="./img/mouse.png" alt="Mouse Gamer Logitech G502">
+					</div>
+					<span class="categoria-card">MAIS VENDIDO</span>
+					<h3>Mouse Gamer Logitech G502</h3>
+					<p>Precisão e conforto para longas sessões.</p>
+					<div class="rodape-card">
+						<strong>R$ 299,90</strong>
+						<a class="botao-comprar" href="https://wa.me/5511969289772?text=Olá!%20Quero%20comprar%20o%20Mouse%20Gamer%20Logitech%20G502." target="_blank" rel="noopener">Comprar</a>
+					</div>
+				</article>
+				<article class="card-produto" data-produto="teclado mecanico redragon teclado periferico rgb">
+					<div class="imagem-card">
+						<img src="./img/teclado.png" alt="Teclado Mecânico Redragon">
+					</div>
+					<span class="categoria-card">OFERTA</span>
+					<h3>Teclado Mecânico Redragon</h3>
+					<p>Resposta rápida e iluminação RGB.</p>
+					<div class="rodape-card">
+						<strong>R$ 349,90</strong>
+						<a class="botao-comprar" href="https://wa.me/5511969289772?text=Olá!%20Quero%20comprar%20o%20Teclado%20Mecânico%20Redragon." target="_blank" rel="noopener">Comprar</a>
+					</div>
+				</article>
+				<article class="card-produto" data-produto="headset hyperx cloud ii headset fone acessorio">
+					<div class="imagem-card">
+						<img src="./img/headset.png" alt="Headset HyperX Cloud II">
+					</div>
+					<span class="categoria-card">PREMIUM</span>
+					<h3>Headset HyperX Cloud II</h3>
+					<p>Som imersivo e microfone para suas partidas.</p>
+					<div class="rodape-card">
+						<strong>R$ 499,90</strong>
+						<a class="botao-comprar" href="https://wa.me/5511969289772?text=Olá!%20Quero%20comprar%20o%20Headset%20HyperX%20Cloud%20II." target="_blank" rel="noopener">Comprar</a>
+					</div>
+				</article>
+				<article class="card-produto" data-produto="monitor 24 aoc 144hz monitor tela gamer">
+					<div class="imagem-card">
+						<img src="./img/monitor.png" alt="Monitor AOC 24 144Hz">
+					</div>
+					<span class="categoria-card">144 HZ</span>
+					<h3>Monitor 24&quot; AOC 144Hz</h3>
+					<p>Fluidez e imagem para trabalho e jogos.</p>
+					<div class="rodape-card">
+						<strong>R$ 899,90</strong>
+						<a class="botao-comprar" href="https://wa.me/5511969289772?text=Olá!%20Quero%20comprar%20o%20Monitor%2024%20AOC%20144Hz." target="_blank" rel="noopener">Comprar</a>
+					</div>
+				</article>
+			</div>
+			<p class="nenhum-produto" id="nenhum-produto">Nenhum produto encontrado.</p>
+		</section>
+		
+		<section class="secao-beneficios">
+			<div class="beneficios">
+				<span><i class="fa-solid fa-check"></i></span>
+				<div><strong>Compra segura</strong><small>Atendimento de confiança</small></div>
+			</div>
+			<div class="beneficios">
+				<span><i class="fa-solid fa-bolt"></i></span>
+				<div><strong>Entrega rápida</strong><small>Consulte nossa região</small></div>
+			</div>
+			<div class="beneficios">
+				<span><i class="fa-solid fa-box"></i></span>
+				<div><strong>Produtos selecionados</strong><small>Tecnologia de qualidade</small></div>
+			</div>
+			<div class="beneficios">
+				<span><i class="fa-solid fa-comment"></i></span>
+				<div><strong>Atendimento</strong><small>Fale conosco no WhatsApp</small></div>
+			</div>
+		</section>
+		
+		<section class="secao-avaliacoes" id="avaliacoes">
+			<div class="titulo-secao">
+				<span>CLIENTES</span>
+				<h2>O que nossos clientes dizem</h2>
+				<p>Algumas avaliações de quem já comprou com a TechPoint.</p>
+			</div>
+			<div class="grade-avaliacoes">
+				<article class="avaliacoes">
+					<img src="./img/cliente-lucas.jpg" alt="Foto do cliente Lucas Fernandes">
+					<div>
+						<h3>Lucas Fernandes</h3>
+						<div class="estrelas">
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+						</div>
+						<p>"Produto excelente. Chegou rápido e muito bem embalado. Recomendo!"</p>
+						<small>São Paulo SP</small>
+					</div>
+				</article>
+				<article class="avaliacoes">
+					<img src="./img/cliente-juliana.jpg" alt="Foto do cliente Juliana Costa">
+					<div>
+						<h3>Juliana Costa</h3>
+						<div class="estrelas">
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+						</div>
+						<p>"Atendimento ótimo pelo WhatsApp. Me ajudaram a escolher o melhor produto."</p>
+						<small>São Paulo SP</small>
+					</div>
+				</article>
+				<article class="avaliacoes">
+					<img src="./img/cliente-carlos.jpg" alt="Foto do cliente Carlos Mendes">
+					<div>
+						<h3>Carlos Mendes</h3>
+						<div class="estrelas">
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+						</div>
+						<p>"Comprei meu setup completo aqui. Preços justos e produtos de qualidade."</p>
+						<small>São Paulo SP</small>
+					</div>
+				</article>
+				<article class="avaliacoes">
+					<img src="./img/cliente-mariana.jpg" alt="Foto do cliente Mariana Silva">
+					<div>
+						<h3>Mariana Silva</h3>
+						<div class="estrelas">
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+						</div>
+						<p>"Loja confiável e com ótimos produtos. Voltarei a comprar!"</p>
+						<small>São Paulo SP</small>
+					</div>
+				</article>
+			</div>
+		</section>
+		
+		<section class="secao-localizacao" id="localizacao">
+			<div class="conteudo-localizacao">
+				<div class="texto-localizacao">
+					<span>VISITE NOSSA LOJA</span>
+					<h2>Estamos na Avenida Paulista</h2>
+					<p>
+						Passe na nossa loja para conhecer os produtos,
+						tirar suas dúvidas e receber atendimento presencial.
+					</p>
+					<div class="endereco">
+						<strong>TechPoint Store</strong>
+						<p>Av. Paulista, 1578<br>São Paulo - SP<br>CEP 01310-200</p>
+					</div>
+					<a class="botao-principal" href="https://www.google.com/maps/search/?api=1&query=Avenida+Paulista+1578+São+Paulo" target="_blank" rel="noopener">
+						Abrir no Google Maps
+					</a>
+				</div>
+				<div class="mapa">
+					<iframe	src="https://www.google.com/maps?q=Avenida%20Paulista%201578%2C%20S%C3%A3o%20Paulo%2C%20SP&output=embed" title="Mapa da localização da TechPoint Store na Avenida Paulista"	loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+				</div>
+			</div>
+		</section>
+	</main>
+	
+	<footer class="rodape">
+		<div class="conteudo-rodape">
+			<div>
+                <a href="#inicio" class="logo logo-rodape">
+                    <span class="logo-icone">T</span>
+                    <span>TechPoint</span>
+                </a>
+                <p>Tecnologia, atendimento e produtos selecionados para você.</p>
+            </div>
+			<div class="links-rodape">
+                <h3>Links rápidos</h3>
+                <a href="#inicio">Início</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#avaliacoes">Avaliações</a>
+                <a href="#localizacao">Localização</a>
+            </div>
+			<div>
+				<h3>Atendimento</h3>
+				<p>Segunda a sábado</p>
+				<p>09:00 às 18:00</p>
+				<a class="link-whatsapp"
+				   href="https://wa.me/5511969289772?text=Olá!%20Quero%20falar%20com%20a%20TechPoint."
+				   target="_blank" rel="noopener">
+					WhatsApp: (11) 96928-9772
+				</a>
+			</div>
+		</div>
+		<div class="copyright">
+			© 2026 TechPoint Store. Todos os direitos reservados.
+		</div>
+	</footer>
+	
+	<script src="./src/js/script.js"></script>
+</body>
+</html>

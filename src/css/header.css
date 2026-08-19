@@ -1,0 +1,87 @@
+.cabecalho {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	z-index: 1000;
+	background: rgba(5, 6, 8, 0.92);
+	border-bottom: 1px solid var(--borda);
+	backdrop-filter: blur(14px);
+}
+.conteudo-cabecalho {
+	width: min(1180px, calc(100% - 40px));
+	height: 78px;
+	margin: auto;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 30px;
+}
+.logo {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-family: "Orbitron", sans-serif;
+	font-size: 19px;
+	font-weight: 700;
+	letter-spacing: 0.5px;
+}
+.logo-icone {
+	width: 34px;
+	height: 34px;
+	display: grid;
+	place-items: center;
+	border-radius: 9px;
+	color: #00101d;
+	background: var(--azul);
+	box-shadow: 0 0 25px rgba(57, 168, 255, 0.35);
+}
+.navegacao {
+	display: flex;
+	align-items: center;
+	gap: 30px;
+}
+.navegacao a {
+	color: #c9ced6;
+	font-size: 13px;
+	font-weight: 600;
+	transition: var(--transicao);
+}
+.navegacao a:hover {
+	color: var(--azul);
+}
+.botao-whatsapp {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 44px;
+	padding: 0 18px;
+	border-radius: 10px;
+	background: var(--verde);
+	color: #031109;
+	font-size: 12px;
+	font-weight: 800;
+	transition: var(--transicao);
+}
+.botao-whatsapp:hover {
+	transform: translateY(-2px);
+	filter: brightness(1.08);
+	box-shadow: 0 10px 30px rgba(37, 211, 102, 0.2);
+}
+.botao-menu {
+	display: none;
+	width: 42px;
+	height: 42px;
+	background: transparent;
+}
+.botao-menu span {
+	display: block;
+	width: 24px;
+	height: 2px;
+	margin: 5px auto;
+	background: white;
+	transition: var(--transicao);
+}
+.menu-mobile {
+	display: none;
+}

@@ -1,0 +1,42 @@
+@import url("./header.css");
+@import url("./banner.css");
+@import url("./footer.css");
+
+:root {
+	--preto: #050608;
+	--preto-2: #0b0e12;
+	--preto-3: #11151b;
+	--cinza: #9ba4b1;
+	--branco: #ffffff;
+	--azul: #39a8ff;
+	--azul-escuro: #0878d1;
+	--verde: #25d366;
+	--borda: rgba(255, 255, 255, 0.09);
+	--sombra: 0 25px 70px rgba(0, 0, 0, 0.35);
+	--trasicao: 0.35s ease; 
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+html {
+	scroll-behavior: smooth;
+}
+body {
+	background: var(--preto);
+	color: var(--branco);
+	font-family: "Montserrat", sans-serif;
+	overflow-x: hidden;
+}
+a {
+	color: inherit;
+	text-decoration: none;
+}
+button, input {
+	font: inherit;
+}
+button {
+	border: 0;
+	cursor: pointer;
+}
